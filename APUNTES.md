@@ -9,7 +9,7 @@ import cors from 'cors'
 ## Crypto - generar IDs únicos (UUID)
 import crypto from 'node:crypto'
 
-## FS - leer/escribir archivos
+## FS - leer/escribir archivos - Usar solo si quieres encriptar los IDs
 import fs from 'node:fs'
 
 ## Zod - validar datos

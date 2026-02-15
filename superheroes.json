@@ -124,5 +124,26 @@
     "eye-color": "Brown",
     "hair-color": "No Hair",
     "image": "https://www.superherodb.com/pictures2/portraits/10/100/835.jpg"
+  },
+  {
+    "id": "274",
+    "name": "Gambit",
+    "powerstats": {
+      "intelligence": "63",
+      "strength": "10",
+      "speed": "23",
+      "durability": "28",
+      "power": "55",
+      "combat": "84"
+    },
+    "full-name": "Remy Etienne LeBeau",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Mutant",
+    "height": "185 cm",
+    "weight": "81 kg",
+    "eye-color": "Red",
+    "hair-color": "Brown",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/64.jpg"
   }
 ]
