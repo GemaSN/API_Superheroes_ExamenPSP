@@ -2,7 +2,7 @@
 GET http://localhost:1234/superheroes
 
 ### Recuperar un superhéroe por id
-GET http://localhost:1234/superheroes/30
+GET http://localhost:1234/superhero/30
 
 ### Recuperar superhéroes por nombre
 GET http://localhost:1234/superheroes?name=Batman

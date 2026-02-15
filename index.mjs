@@ -1,6 +1,16 @@
-import express from 'express';
-import cors from 'cors';
+// Express - framework para crear el servidor
+import express from 'express'
 
+// CORS - permitir peticiones desde otros dominios
+import cors from 'cors'
+
+// Crypto - generar IDs únicos (UUID)
+import crypto from 'node:crypto'
+
+// FS - leer/escribir archivos
+import fs from 'node:fs'
+
+// Importar la clase JSON
 import superheroes from './superheroes.json' with { type: 'json' }
 
 /**
@@ -31,11 +41,14 @@ app.use(cors())
  *          - Delete --> Eliminar un recurso
  */
 
+
+///////////////////////////// METODO GET /////////////////////////////
+
 // Recuperar todos los superheroes con o sin filtros
 //      ¿Porque lo hacemos así? --> Porque no podemos tener la misma llamada a la API
 //      por lo tanto usamos 'if' para añadir condiciones de filtrado  
 app.get('/superheroes', (req, res) => {
-    const { name, alignment } = req.query
+    const { name, alignment } = req.query // req.query --> Consultar un valor en el request '?'
     
     let filteredHeroes = superheroes
     
@@ -57,8 +70,8 @@ app.get('/superheroes', (req, res) => {
 })
 
 // Obtener un superheroe por su id
-app.get('/superheroes/:id', (req, res) => {
-    const {id} = req.params
+app.get('/superhero/:id', (req, res) => {
+    const {id} = req.params // req.params --> Consultar parametro '/'
 
     // Le pasamos un 'filtro' para que nos encuente un heroe por su id
     const hero = superheroes.find(hero => hero.id === id)
@@ -72,8 +85,23 @@ app.get('/superheroes/:id', (req, res) => {
 })
 
 
+///////////////////////////// METODO POST /////////////////////////////
+app.post('/heroes', (req, res) => {
+    const result = validateHeros(req.body)
 
+    if(!result.success) {
+        return res.status(400).json({error: JSON.parse(result.error.message)})
+    }
 
+    const newHero = {
+        id: crypto.randomUUID(),
+        ...result.data
+    }
+
+    superheroes.push(newHero)
+    fs.writeFileSync('./superheroes.json', JSON.stringify(superheroes, null, 2))
+    res.status(201).json(newHero)
+})
 
 
 // Esto siempre se realiza para decirle en que puerto estamos escuchando
