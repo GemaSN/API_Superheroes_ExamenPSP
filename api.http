@@ -1,0 +1,51 @@
+### Recuperar todos los superhéroes
+GET http://localhost:1234/superheroes
+
+### Recuperar un superhéroe por id
+GET http://localhost:1234/superheroes/30
+
+### Recuperar superhéroes por nombre
+GET http://localhost:1234/superheroes?name=Batman
+
+### Recuperar superhéroes por alineamiento
+GET http://localhost:1234/superheroes?alignment=good
+
+### Recuperar superhéroes con combate mayor a 90
+GET http://localhost:1234/superheroes?minCombat=90
+
+### Crear un superhéroe con POST
+POST http://localhost:1234/superheroes
+Content-Type: application/json
+
+{
+  "id": "274",
+  "name": "Gambit",
+  "powerstats": {
+    "intelligence": "63",
+    "strength": "10",
+    "speed": "23",
+    "durability": "28",
+    "power": "55",
+    "combat": "84"
+  },
+    "full-name": "Remy Etienne LeBeau",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Mutant",
+    "height": "185 cm",
+    "weight": "81 kg",
+    "eye-color": "Red",
+    "hair-color": "Brown",
+  "image": "https://www.superherodb.com/pictures2/portraits/10/100/64.jpg"
+}
+
+### Actualizar un superhéroe
+PATCH http://localhost:1234/superheroes/30
+Content-Type: application/json
+
+{
+  "eye-color": "Green"
+}
+
+### Eliminar un superhéroe
+DELETE http://localhost:1234/superheroes/274

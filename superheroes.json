@@ -1,0 +1,128 @@
+[
+  {
+    "id": "30",
+    "name": "Ant-Man",
+    "powerstats": {
+      "intelligence": "100",
+      "strength": "18",
+      "speed": "23",
+      "durability": "28",
+      "power": "32",
+      "combat": "32"
+    },
+    "full-name": "Hank Pym",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Human",
+    "height": "211 cm",
+    "weight": "122 kg",
+    "eye-color": "Blue",
+    "hair-color": "Blond",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/857.jpg"
+  },
+  {
+    "id": "38",
+    "name": "Aquaman",
+    "powerstats": {
+      "intelligence": "81",
+      "strength": "85",
+      "speed": "79",
+      "durability": "80",
+      "power": "100",
+      "combat": "80"
+    },
+    "full-name": "Orin",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Atlantean",
+    "height": "185 cm",
+    "weight": "146 kg",
+    "eye-color": "Blue",
+    "hair-color": "Blond",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/634.jpg"
+  },
+  {
+    "id": "70",
+    "name": "Batman",
+    "powerstats": {
+      "intelligence": "100",
+      "strength": "26",
+      "speed": "27",
+      "durability": "50",
+      "power": "47",
+      "combat": "100"
+    },
+    "full-name": "Bruce Wayne",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Human",
+    "height": "188 cm",
+    "weight": "95 kg",
+    "eye-color": "blue",
+    "hair-color": "black",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/639.jpg"
+  },
+  {
+    "id": "106",
+    "name": "Black Panther",
+    "powerstats": {
+      "intelligence": "88",
+      "strength": "16",
+      "speed": "30",
+      "durability": "60",
+      "power": "41",
+      "combat": "100"
+    },
+    "full-name": "T'Challa",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Human",
+    "height": "183 cm",
+    "weight": "90 kg",
+    "eye-color": "Brown",
+    "hair-color": "Black",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/247.jpg"
+  },
+  {
+    "id": "149",
+    "name": "Captain America",
+    "powerstats": {
+      "intelligence": "69",
+      "strength": "19",
+      "speed": "38",
+      "durability": "55",
+      "power": "60",
+      "combat": "100"
+    },
+    "full-name": "Steve Rogers",
+    "alignment": "good",
+    "gender": "Male",
+    "race": "Human",
+    "height": "188 cm",
+    "weight": "108 kg",
+    "eye-color": "blue",
+    "hair-color": "blond",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/274.jpg"
+  },
+  {
+    "id": "213",
+    "name": "Deadpool",
+    "powerstats": {
+      "intelligence": "69",
+      "strength": "32",
+      "speed": "50",
+      "durability": "100",
+      "power": "100",
+      "combat": "100"
+    },
+    "full-name": "Wade Wilson",
+    "alignment": "neutral",
+    "gender": "Male",
+    "race": "Mutant",
+    "height": "188 cm",
+    "weight": "95 kg",
+    "eye-color": "Brown",
+    "hair-color": "No Hair",
+    "image": "https://www.superherodb.com/pictures2/portraits/10/100/835.jpg"
+  }
+]
